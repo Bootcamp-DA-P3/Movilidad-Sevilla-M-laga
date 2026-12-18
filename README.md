@@ -1,14 +1,3 @@
 # Movilidad Sevilla–Málaga
 
 Proyecto final de análisis de movilidad municipal hacia las capitales de Málaga y Sevilla.
-
-- [Piloto Torremolinos → Málaga](docs/auditoria_piloto_malaga.md): dos días de diciembre de 2024, metodología, fuentes y limitaciones.
-- [Script del piloto](scripts/auditar_od_malaga.py) y [pruebas](scripts/test_auditar_od_malaga.py).
-
-Ejecuta las pruebas desde la raíz con Python 3:
-
-```sh
-python -m unittest discover -s scripts -p 'test_*.py'
-```
-
-Las matrices originales no se incluyen; se enlazan desde el informe. Esta entrega no cubre toda la movilidad de ambas provincias ni incluye todavía la aplicación final.
