@@ -2,8 +2,6 @@
 
 Proyecto final de análisis de movilidad municipal hacia las capitales de Málaga y Sevilla.
 
-- [Análisis del briefing](docs/analisis_briefing.md) y [matriz de requisitos](docs/matriz_requisitos.csv).
-- [Inicio de la auditoría de Málaga](docs/inicio_auditoria_malaga.md).
 - [Piloto Torremolinos → Málaga](docs/auditoria_piloto_malaga.md): dos días de diciembre de 2024, metodología, fuentes y limitaciones.
 - [Script del piloto](scripts/auditar_od_malaga.py) y [pruebas](scripts/test_auditar_od_malaga.py).
 
