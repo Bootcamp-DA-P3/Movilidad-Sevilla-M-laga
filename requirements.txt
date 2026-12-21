@@ -3,3 +3,4 @@ streamlit
 plotly
 # Usamos DuckDB para construir y consultar la base de movilidad.
 duckdb==2.0.1
+holidays==0.111
