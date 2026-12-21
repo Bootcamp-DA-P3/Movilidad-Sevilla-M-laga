@@ -2,6 +2,16 @@
 
 Proyecto final de análisis de movilidad municipal hacia las capitales de Málaga y Sevilla.
 
+## Objetivo y requisitos de la aplicación
+
+**Objetivo.** Analizamos los principales flujos entre zonas de Málaga y Sevilla, los viajes hacia cada capital y el grado de dependencia de cada zona. Comparamos laborables y festivos para ver cómo cambian el volumen de viajes y las posiciones en el ranking.
+
+**Usuarios.** La aplicación está pensada para quienes quieran explorar la movilidad de ambas provincias sin tener que consultar directamente la base de datos.
+
+**Funciones.** En Streamlit, el usuario podrá elegir provincia y tipo de día, consultar un mapa de flujos y comparar gráficos y rankings. También podrá ajustar cuántas zonas se muestran, elegir el umbral de dependencia y descargar los datos filtrados en CSV.
+
+**Criterios de aceptación.** Comprobaremos que los filtros actualicen el mapa, los gráficos y las tablas, y que las cifras mostradas y descargadas coincidan con las consultas a DuckDB. Verificaremos que los días sin archivo se distingan de los días con cero viajes y que las zonas agrupadas se mantengan como una sola unidad.
+
 ## Cómo preparamos y usamos los datos
 
 Partimos de 360 archivos diarios del MITMA (55,13 GB) y creamos una base DuckDB de 55,06 MB para analizar la movilidad entre julio de 2024 y junio de 2025.
