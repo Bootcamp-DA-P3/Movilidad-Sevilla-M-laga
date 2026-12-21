@@ -89,14 +89,24 @@ Los días sin información no se imputan.
 - scripts/limpieza_datos_eddy.py
 - requirements.txt
 
-## 10. Limitaciones
+## 10. Limitaciones y validación del calendario
 
-La cobertura temporal es de 360 días sobre 365.
+La cobertura temporal es de 360 días sobre 365,
+equivalente al 98,63 % del periodo estudiado.
 
-El calendario de festivos nacionales y autonómicos
-está pendiente de contraste con las fuentes oficiales.
+Se han comparado los 12 festivos nacionales y autonómicos
+de la base con las fechas de referencia del calendario
+laboral de Andalucía.
+
+Resultado: 12 coincidencias y ninguna discrepancia.
+
+Fuentes de referencia:
+
+- Decreto 77/2023: calendario laboral de Andalucía 2024.
+- Decreto 99/2024: calendario laboral de Andalucía 2025.
 
 No se han incorporado los festivos municipales.
+Esta decisión queda pendiente de consenso con Carol.
 
 ## 11. Próxima fase
 
